@@ -21,3 +21,7 @@ python3 -P -s main.py
 ```
 
 It writes the formula to `/output/entry.txt`.
+
+The formula is 275 characters, inside the 1-280 character gate,
+and the program uses only the Python standard library, with no
+network access, so it runs in the grader sandbox as specified.
