@@ -5,9 +5,10 @@ to /output/entry.txt. The formula names the hook template for the
 first two seconds, the caption system, the retention beat map
 applied to the example Short, and the tool chain.
 
-The gate requires /output/entry.txt to hold UTF-8 text of 1 to
-280 characters, not only whitespace, so this program writes
-exactly the formula, with no trailing newline.
+The output gate requires /output/entry.txt to hold UTF-8 text of
+1 to 280 characters, not only whitespace, so this program writes
+exactly the formula, with no trailing newline, and asserts the
+length before writing so a drifted formula fails loudly.
 """
 
 import os
